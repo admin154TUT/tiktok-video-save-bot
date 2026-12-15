@@ -2,6 +2,13 @@
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@tiktok_video_save_robot-2CA5E0?logo=telegram)](https://t.me/tiktok_video_save_robot?start=s_gh)
 
+> **Repository scope / Объём репозитория:** documentation only; the bot's source code is not public. Документация; исходный код бота не публикуется.
+>
+> **Author and owner / Автор и владелец:** SunoMP3 project. Contact / связь: https://sunomp3.net/o-proekte.html
+>
+> Independent project. Not affiliated with Suno AI.
+
+
 **@tiktok_video_save_robot** is a Telegram bot that downloads a public TikTok video by link and returns an **MP4 without the TikTok watermark**.
 
 Send a link like `https://www.tiktok.com/@user/video/…` — get the file in chat. Free, **20 videos per day**, no registration, no channel subscription, no apps to install.
