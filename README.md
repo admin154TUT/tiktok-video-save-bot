@@ -1,43 +1,12 @@
-# TikTok Video Save Bot — download TikTok videos without watermark in Telegram
+# TikTok Video Save Bot — скачать видео из TikTok без водяного знака в Telegram
 
-[![Telegram bot](https://img.shields.io/badge/Telegram-@tiktok_video_save_robot-2CA5E0?logo=telegram)](https://t.me/tiktok_video_save_robot?start=s_gh)
+[![Telegram bot](https://img.shields.io/badge/Telegram-@tiktok_video_save_robot-2CA5E0?logo=telegram)](https://t.me/tiktok_video_save_robot?start=s_gh_readme)
 
 > **Repository scope / Объём репозитория:** documentation only; the bot's source code is not public. Документация; исходный код бота не публикуется.
 >
 > **Author and owner / Автор и владелец:** SunoMP3 project. Contact / связь: https://sunomp3.net/o-proekte.html
 >
 > Independent project. Not affiliated with Suno AI.
-
-
-**@tiktok_video_save_robot** is a Telegram bot that downloads a public TikTok video by link and returns an **MP4 without the TikTok watermark**.
-
-Send a link like `https://www.tiktok.com/@user/video/…` — get the file in chat. Free, **20 videos per day**, no registration, no channel subscription, no apps to install.
-
-**Bot:** [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh) · **Guide (RU):** https://sunomp3.net/bot-tiktok.html
-
-**Расширенный FAQ (RU):** [FAQ-RU.md](FAQ-RU.md) — 169 вопросов и ответов.
-
-## How to download a TikTok video without watermark
-
-1. Open the video in TikTok → «Share» → «Copy link».
-2. Send the link to [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh).
-3. Get an MP4 file in chat — usually 10–40 seconds.
-
-Works on phone and desktop.
-
-## What it does
-
-- Accepts a public TikTok video link and returns MP4 with sound.
-- Removes the TikTok watermark from the downloaded version.
-- Free 20 videos per day. No channel subscription and no registration required.
-
-## Limits and honest details
-
-- Public video links only. Private profiles, profile links and feed links are not supported.
-- Photo posts are not supported — video only.
-- If a video was already re-uploaded with a watermark baked into the picture, the watermark stays. The bot doesn't edit the video to remove it.
-- Files over 50 MB can't be sent by a Telegram bot.
-
 
 ## По-русски: скачать видео из Тик Ток без водяного знака
 
@@ -299,6 +268,38 @@ Works on phone and desktop.
 
 Смотрите на условия: нужна ли подписка на каналы, просят ли пароль, какой лимит и что бот не поддерживает. У @tiktok_video_save_robot — 20 видео в сутки, без подписки и регистрации, только публичные видео и без фото-постов.
 
+
+
+**@tiktok_video_save_robot** is a Telegram bot that downloads a public TikTok video by link and returns an **MP4 without the TikTok watermark**.
+
+Send a link like `https://www.tiktok.com/@user/video/…` — get the file in chat. Free, **20 videos per day**, no registration, no channel subscription, no apps to install.
+
+**Bot:** [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh_readme) · **Guide (RU):** https://sunomp3.net/bot-tiktok.html
+
+**FAQ (RU):** [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов.
+
+## How to download a TikTok video without watermark
+
+1. Open the video in TikTok → «Share» → «Copy link».
+2. Send the link to [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh_readme).
+3. Get an MP4 file in chat — usually 10–40 seconds.
+
+Works on phone and desktop.
+
+## What it does
+
+- Accepts a public TikTok video link and returns MP4 with sound.
+- Removes the TikTok watermark from the downloaded version.
+- Free 20 videos per day. No channel subscription and no registration required.
+
+## Limits and honest details
+
+- Public video links only. Private profiles, profile links and feed links are not supported.
+- Photo posts are not supported — video only.
+- If a video was already re-uploaded with a watermark baked into the picture, the watermark stays. The bot doesn't edit the video to remove it.
+- Files over 50 MB can't be sent by a Telegram bot.
+
+
 ## FAQ
 
 **Is it free?** Yes. 20 videos per day, no registration.
@@ -315,12 +316,12 @@ Works on phone and desktop.
 
 ## Other bots of the network
 
-- [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh) — Suno track → MP3 with cover and ID3 tags, WAV, lyrics
-- [@SunoWavBot](https://t.me/SunoWavBot?start=s_gh) — WAV 44.1 kHz / 16 bit from Suno
-- [@SunoTextBot](https://t.me/SunoTextBot?start=s_gh) — cut a song
-- [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh) — remove vocals, instrumental
-- [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh) — extract MP3 from video
-- [@threads_video_robot](https://t.me/threads_video_robot?start=s_gh) — Threads video by post link
+- [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh_readme) — Suno track → MP3 with cover and ID3 tags, WAV, lyrics
+- [@SunoWavBot](https://t.me/SunoWavBot?start=s_gh_readme) — WAV 44.1 kHz / 16 bit from Suno
+- [@SunoTextBot](https://t.me/SunoTextBot?start=s_gh_readme) — cut a song
+- [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh_readme) — remove vocals, instrumental
+- [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh_readme) — extract MP3 from video
+- [@threads_video_robot](https://t.me/threads_video_robot?start=s_gh_readme) — Threads video by post link
 
 ## Keywords
 
