@@ -8,6 +8,8 @@ Send a link like `https://www.tiktok.com/@user/video/…` — get the file in ch
 
 **Bot:** [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh) · **Guide (RU):** https://sunomp3.net/bot-tiktok.html
 
+**Расширенный FAQ (RU):** [FAQ-RU.md](FAQ-RU.md) — 169 вопросов и ответов.
+
 ## How to download a TikTok video without watermark
 
 1. Open the video in TikTok → «Share» → «Copy link».
