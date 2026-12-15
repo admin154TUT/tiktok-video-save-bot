@@ -4,7 +4,7 @@
 
 **@tiktok_video_save_robot** is a Telegram bot that downloads a public TikTok video by link and returns an **MP4 without the TikTok watermark**.
 
-Send a link like `https://www.tiktok.com/@user/video/…` — get the file in chat. Free, **20 videos per day**, no registration, no apps to install.
+Send a link like `https://www.tiktok.com/@user/video/…` — get the file in chat. Free, **20 videos per day**, no registration, no channel subscription, no apps to install.
 
 **Bot:** [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh) · **Guide (RU):** https://sunomp3.net/bot-tiktok.html
 
@@ -20,7 +20,7 @@ Works on phone and desktop.
 
 - Accepts a public TikTok video link and returns MP4 with sound.
 - Removes the TikTok watermark from the downloaded version.
-- Free 20 videos per day.
+- Free 20 videos per day. No channel subscription and no registration required.
 
 ## Limits and honest details
 
