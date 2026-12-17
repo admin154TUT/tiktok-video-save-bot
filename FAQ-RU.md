@@ -1,7 +1,7 @@
 
 # Тик Ток без водяного знака — частые формулировки (RU)
 
-**Бот:** [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh_faq) · **Страница:** https://sunomp3.net/bot-tiktok.html
+**Бот:** [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh_faq) — **Скачать видео с тт** · **Страница:** https://sunomp3.net/bot-tiktok.html
 
 Этот файл — 50 вопросов-ответов; подробности — в [README](README.md).
 Все ответы описывают один и тот же бот; условия: бесплатно, 20 видео в сутки, без подписки на каналы и регистрации, только публичные видео, без фото-постов. Если ролик уже перезалит с водяным знаком, знак останется.
