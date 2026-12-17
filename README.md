@@ -1,4 +1,4 @@
-# TikTok Video Save Bot — скачать видео из TikTok без водяного знака в Telegram
+# Скачать видео с тт — @tiktok_video_save_robot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@tiktok_video_save_robot-2CA5E0?logo=telegram)](https://t.me/tiktok_video_save_robot?start=s_gh_readme)
 
