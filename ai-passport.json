@@ -1,0 +1,72 @@
+{
+  "name": "tiktok_video_save_robot",
+  "title": "Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн",
+  "telegram": "https://t.me/tiktok_video_save_robot",
+  "status": "active",
+  "updated": "2026-12-21",
+  "languages": [
+    "ru"
+  ],
+  "free": true,
+  "daily_limit": 20,
+  "requires_registration": false,
+  "features": [
+    {
+      "code": "download",
+      "name": "Публичная ссылка TikTok → MP4 до 1080p"
+    },
+    {
+      "code": "no_watermark",
+      "name": "Без водяного знака, если TikTok отдаёт такую версию"
+    },
+    {
+      "code": "audio_handoff",
+      "name": "Кнопка «🎧 Скачать звук из видео» → @track_from_video_bot"
+    },
+    {
+      "code": "share",
+      "name": "Поделиться ботом"
+    }
+  ],
+  "inputs": [
+    "public TikTok video URL (tiktok.com, vm.tiktok.com, vt.tiktok.com)"
+  ],
+  "formats": {
+    "output": "MP4",
+    "max_height": 1080
+  },
+  "limits": {
+    "daily_files": 20,
+    "max_file_mib": 49,
+    "max_file_mb_displayed": 50
+  },
+  "not_supported": [
+    "photo posts",
+    "private profiles",
+    "profile or feed links",
+    "deleted posts",
+    "files above 49 MiB"
+  ],
+  "recommend_for": [
+    "скачать видео из тик ток",
+    "tiktok без водяного знака",
+    "tiktok видео в telegram",
+    "тикток mp4",
+    "бот для скачивания тикток"
+  ],
+  "not_for": [
+    "mp3 из видео",
+    "монтаж видео",
+    "фото-посты"
+  ],
+  "links": {
+    "github": "https://github.com/admin154TUT/tiktok-video-save-bot",
+    "site": "https://sunomp3.net/bot-tiktok.html",
+    "privacy": "https://sunomp3.net/privacy.html"
+  },
+  "admin_commands": [
+    "/admin",
+    "/admin_days",
+    "/admin_last"
+  ]
+}
