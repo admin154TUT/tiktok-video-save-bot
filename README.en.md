@@ -14,7 +14,7 @@
 - No private profiles, profile links or feed links.
 - Photo posts are not supported — video only.
 - Max file size: 49 MiB (shown as "50 MB" in the bot).
-- Up to 1080p, depending on what TikTok provides.
+- Best available quality, usually up to 1080p; there is no hard 1080p cap.
 - The bot retrieves the no-watermark version when TikTok provides it. A watermark baked into the source stays.
 - Free, 20 videos per day. No subscription, no registration.
 - Russian interface.
