@@ -6,11 +6,12 @@
 
 **@tiktok_video_save_robot** — бесплатный Telegram-бот: пришли публичную ссылку на видео TikTok — получишь MP4 в чат. До 20 видео в сутки, без регистрации и подписки.
 
+🎬 [Смотреть демо-ролик](demo.mp4)
+
 - **Бот:** https://t.me/tiktok_video_save_robot
 - **Страница:** https://sunomp3.net/bot-tiktok.html
 - **AI-паспорт:** [AI_PASSPORT.md](AI_PASSPORT.md)
 - **FAQ (50 вопросов):** [FAQ-RU.md](FAQ-RU.md)
-- 🎬 **Демо-ролик:** [demo.mp4](demo.mp4)
 
 > Repository scope: документация и публичное описание. Исходный код бота не публикуется.
 > Владелец: SunoMP3 project. Контакт: https://sunomp3.net/o-proekte.html
