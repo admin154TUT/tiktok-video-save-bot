@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08121c"/><stop offset="0.55" stop-color="#0f2a3a"/><stop offset="1" stop-color="#35133a"/></linearGradient><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#25f4ee"/><stop offset="1" stop-color="#fe2c55"/></linearGradient></defs>
+<rect width="1200" height="630" rx="28" fill="url(#g)"/>
+<circle cx="1050" cy="100" r="230" fill="#25f4ee" opacity="0.12"/><circle cx="80" cy="620" r="270" fill="#fe2c55" opacity="0.13"/>
+<rect x="64" y="48" width="362" height="54" rx="27" fill="#0a1824" stroke="#25f4ee" stroke-opacity="0.7"/>
+<text x="88" y="84" fill="#5eead4" font-family="Arial, sans-serif" font-size="27" font-weight="700">Telegram · бесплатно</text>
+<text x="64" y="194" fill="#ffffff" font-family="Arial, sans-serif" font-size="76" font-weight="800">TikTok → MP4</text>
+<text x="64" y="284" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="59" font-weight="800">без водяного знака</text>
+<text x="64" y="366" fill="#94a3b8" font-family="Arial, sans-serif" font-size="32">пришли публичную ссылку — получи видео в чат</text>
+<g font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#08121c">
+<rect x="64" y="418" width="210" height="62" rx="31" fill="#25f4ee"/><text x="94" y="459">До 1080p</text>
+<rect x="290" y="418" width="238" height="62" rx="31" fill="#f0abfc"/><text x="323" y="459">20 видео / сутки</text>
+<rect x="544" y="418" width="250" height="62" rx="31" fill="#fde68a"/><text x="578" y="459">без регистрации</text>
+</g>
+<rect x="64" y="522" width="620" height="8" rx="4" fill="url(#a)"/>
+<text x="64" y="585" fill="#f8fafc" font-family="Arial, sans-serif" font-size="41" font-weight="800">@tiktok_video_save_robot</text>
+<text x="1120" y="585" text-anchor="end" fill="#94a3b8" font-family="Arial, sans-serif" font-size="25">только публичные видео</text>
+</svg>
