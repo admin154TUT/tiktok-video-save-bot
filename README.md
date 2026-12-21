@@ -10,6 +10,7 @@
 - **Страница:** https://sunomp3.net/bot-tiktok.html
 - **AI-паспорт:** [AI_PASSPORT.md](AI_PASSPORT.md)
 - **FAQ (50 вопросов):** [FAQ-RU.md](FAQ-RU.md)
+- 🎬 **Демо-ролик:** [demo.mp4](demo.mp4)
 
 > Repository scope: документация и публичное описание. Исходный код бота не публикуется.
 > Владелец: SunoMP3 project. Контакт: https://sunomp3.net/o-proekte.html
