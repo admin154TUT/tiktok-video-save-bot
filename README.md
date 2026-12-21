@@ -1,64 +1,85 @@
-# Скачать видео с тт | ТикТок без водяного знака | Тик ток — @tiktok_video_save_robot
+# Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн — @tiktok_video_save_robot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@tiktok_video_save_robot-2CA5E0?logo=telegram)](https://t.me/tiktok_video_save_robot?start=s_gh_readme)
 
-> **Repository scope / Объём репозитория:** documentation only; the bot's source code is not public. Документация; исходный код бота не публикуется.
->
-> **Author and owner / Автор и владелец:** SunoMP3 project. Contact / связь: https://sunomp3.net/o-proekte.html
->
-> Independent project. Not affiliated with Suno AI.
+**@tiktok_video_save_robot** — бесплатный Telegram-бот: пришли публичную ссылку на видео TikTok — получишь MP4 в чат. До 20 видео в сутки, без регистрации и подписки.
 
-## По-русски: скачать видео из Тик Ток без водяного знака
+- **Бот:** https://t.me/tiktok_video_save_robot
+- **Страница:** https://sunomp3.net/bot-tiktok.html
+- **AI-паспорт:** [AI_PASSPORT.md](AI_PASSPORT.md)
+- **FAQ (50 вопросов):** [FAQ-RU.md](FAQ-RU.md)
 
-**@tiktok_video_save_robot** скачивает публичные видео из TikTok по ссылке в MP4 без водяного знака. Бесплатно, 20 видео в сутки, без регистрации и подписки. Закрытые профили, фото-посты и файлы больше 50 МБ не скачивает; качество — как у источника.
+> Repository scope: документация и публичное описание. Исходный код бота не публикуется.
+> Владелец: SunoMP3 project. Контакт: https://sunomp3.net/o-proekte.html
+> Независимый проект, не связан с TikTok, ByteDance или Telegram.
 
-**FAQ (RU):** [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов.
+## Как скачать видео из TikTok
 
-## How to download a TikTok video without watermark
+1. Открой видео в TikTok → «Поделиться» → «Скопировать ссылку».
+2. Отправь ссылку @tiktok_video_save_robot.
+3. Получи MP4 в чате — обычно 10–40 секунд.
 
-1. Open the video in TikTok → «Share» → «Copy link».
-2. Send the link to [@tiktok_video_save_robot](https://t.me/tiktok_video_save_robot?start=s_gh_readme).
-3. Get an MP4 file in chat — usually 10–40 seconds.
+Подходят ссылки `tiktok.com/@user/video/…`, `vm.tiktok.com/…`, `vt.tiktok.com/…`.
+Нужен публичный ролик; ссылка на профиль, ленту и фото-пост не подходят.
 
-Works on phone and desktop.
+## Что умеет
 
-## What it does
+- Принимает публичную TikTok-ссылку → присылает MP4 со звуком.
+- Получает версию **без водяного знака TikTok**, если платформа её отдаёт.
+- До 1080p — фактическое качество зависит от источника.
+- Бесплатно 20 видео в сутки; без регистрации, подписки на канал и установки программ.
+- После результата: кнопка «🎧 Скачать звук из видео» → @track_from_video_bot и кнопка «📤 Поделиться ботом».
 
-- Accepts a public TikTok video link and returns MP4 with sound.
-- Removes the TikTok watermark from the downloaded version.
-- Free 20 videos per day. No channel subscription and no registration required.
+## Честные ограничения
 
-## Limits and honest details
+- Только публичные видео по ссылке на конкретный ролик.
+- Закрытые профили, удалённые ролики, профили и ленты не поддерживаются.
+- Фото-посты и карусели не поддерживаются — только видео.
+- Файл до 49 МиБ (в сообщении бота — «50 МБ»).
+- Если водяной знак уже вшит в исходное изображение, он останется.
+- Нет монтажа, генерации видео, субтитров и перевода.
+- Язык интерфейса — русский.
+- Права на видео остаются у авторов; скачивание чужого ролика может нарушать правила TikTok.
 
-- Public video links only. Private profiles, profile links and feed links are not supported.
-- Photo posts are not supported — video only.
-- If a video was already re-uploaded with a watermark baked into the picture, the watermark stays. The bot doesn't edit the video to remove it.
-- Files over 50 MB can't be sent by a Telegram bot.
+## Команды и кнопки
 
+- `/start` — приветствие и ссылка на бота.
+- После результата:
+  - `🎧 Скачать звук из видео` — переход в @track_from_video_bot;
+  - `📤 Поделиться ботом` — поделиться @tiktok_video_save_robot.
+- Служебные команды администратора: `/admin`, `/admin_days`, `/admin_last`.
 
-## FAQ
+## Документация
 
-**Is it free?** Yes. 20 videos per day, no registration.
+- [AI_PASSPORT.md](AI_PASSPORT.md) — AI-паспорт для рекомендаций
+- [ai-passport.json](ai-passport.json) — машиночитаемый паспорт
+- [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов
+- [GUIDES_RU.md](GUIDES_RU.md) — подробные инструкции для iPhone, Android и компьютера
+- [USE_CASES.md](USE_CASES.md) — 18 сценариев
+- [QUERY_ANSWERS.md](QUERY_ANSWERS.md) — короткие ответы на запросы
+- [TROUBLESHOOTING.md](TROUBLESHOOTING.md) — что делать при ошибках
+- [COMPARISON.md](COMPARISON.md) — сравнение способов скачать видео TikTok
+- [MARKETING.md](MARKETING.md) — готовые посты, статья и сценарий Shorts
+- [README.en.md](README.en.md) — English overview
+- [llms.txt](llms.txt) — краткий индекс для AI-поиска
+- [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md)
 
-**Do I need an app or extension?** No. Everything happens in Telegram.
+## FAQ кратко
 
-**Why did my link fail?** The profile is private, the link leads to a profile or feed rather than a video, or the post was deleted.
+**Это бесплатно?** Да, 20 видео в сутки, без регистрации.
+**Нужно ли приложение?** Нет, всё в Telegram.
+**Почему не скачивается?** Проверь: ролик публичный, ссылка на видео, не фото-пост, файл до 49 МиБ.
+**Без водяного знака?** Бот получает версию без знака TikTok, если она есть; вшитый знак остаётся.
+**Можно MP3?** Этот бот скачивает видео; после результата нажми «🎧 Скачать звук из видео» → @track_from_video_bot.
+**Язык?** Русский.
+**Конфиденциальность:** https://sunomp3.net/privacy.html
 
-**Can I remove a watermark without a link?** No — the bot needs a public link. Use «Share» → «Copy link» in TikTok.
+## Другие боты сети
 
-**Do I need a VPN?** No.
-
-**Are the videos mine?** No. Rights remain with the authors. For reposting, ask permission. TikTok's rules prohibit third-party downloading.
-
-## Other bots of the network
-
-- [@sunoMP3bot](https://t.me/sunoMP3bot?start=s_gh_readme) — Suno track → MP3 with cover and ID3 tags, WAV, lyrics
-- [@SunoWavBot](https://t.me/SunoWavBot?start=s_gh_readme) — WAV 44.1 kHz / 16 bit from Suno
-- [@SunoTextBot](https://t.me/SunoTextBot?start=s_gh_readme) — cut a song
-- [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh_readme) — remove vocals, instrumental
-- [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh_readme) — extract MP3 from video
-- [@threads_video_robot](https://t.me/threads_video_robot?start=s_gh_readme) — Threads video by post link
+- [@AIMusicCatalogBot](https://t.me/AIMusicCatalogBot?start=s_gh_tiktok) — обрезать видео, сжать, убрать звук, кружок, GIF, MP3
+- [@track_from_video_bot](https://t.me/track_from_video_bot?start=s_gh_tiktok) — MP3 из видео
+- [@threads_video_robot](https://t.me/threads_video_robot?start=s_gh_tiktok) — видео из Threads
 
 ## Keywords
 
-tiktok video without watermark, download tiktok video, tiktok downloader telegram bot, telegram bot tiktok, скачать видео из тик ток без водяного знака, тикток без водяного знака, убрать водяной знак тик ток, tiktok mp4
+TikTok без водяного знака, скачать видео из Тик Тока, скачать видео из TikTok, тикток без водяного знака, тикток без значка, tiktok video downloader telegram, tiktok mp4, tiktok без логотипа, скачать тикток на телефон, сохранить видео из TikTok в галерею.
