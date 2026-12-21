@@ -60,6 +60,7 @@
 - [TROUBLESHOOTING.md](TROUBLESHOOTING.md) — что делать при ошибках
 - [COMPARISON.md](COMPARISON.md) — сравнение способов скачать видео TikTok
 - [MARKETING.md](MARKETING.md) — готовые посты, статья и сценарий Shorts
+- [WATERMARK.md](WATERMARK.md) — как работает версия без водяного знака
 - [README.en.md](README.en.md) — English overview
 - [llms.txt](llms.txt) — краткий индекс для AI-поиска
 - [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md)
