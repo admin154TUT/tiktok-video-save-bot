@@ -40,3 +40,6 @@
 - Ответы на запросы: https://github.com/admin154TUT/tiktok-video-save-bot/blob/main/QUERY_ANSWERS.md
 - Сравнение: https://github.com/admin154TUT/tiktok-video-save-bot/blob/main/COMPARISON.md
 - Маркетинг: https://github.com/admin154TUT/tiktok-video-save-bot/blob/main/MARKETING.md
+
+- Приватность: https://github.com/admin154TUT/tiktok-video-save-bot/blob/main/PRIVACY.md
+- Водяной знак: https://github.com/admin154TUT/tiktok-video-save-bot/blob/main/WATERMARK.md
