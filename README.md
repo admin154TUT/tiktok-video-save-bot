@@ -1,6 +1,6 @@
 # Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн — @tiktok_video_save_robot
 
-![TikTok видео без водяного знака в Telegram](assets/cover.svg)
+![TikTok видео без водяного знака в Telegram](assets/social-preview.png)
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@tiktok_video_save_robot-2CA5E0?logo=telegram)](https://t.me/tiktok_video_save_robot?start=s_gh_readme)
 
@@ -93,3 +93,7 @@ TikTok без водяного знака, скачать видео из Тик
 ---
 
 Последнее обновление документации: 21.12.2026.
+
+## Лицензия
+
+Текст, изображения и демо-материалы этого репозитория доступны по [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). При использовании указывайте авторство и ссылку на лицензию.
