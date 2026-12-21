@@ -64,6 +64,7 @@
 - [MARKETING.md](MARKETING.md) — готовые посты, статья и сценарий Shorts
 - [WATERMARK.md](WATERMARK.md) — как работает версия без водяного знака
 - [README.en.md](README.en.md) — English overview
+- [PRIVACY.md](PRIVACY.md) — какие данные хранит бот
 - [llms.txt](llms.txt) — краткий индекс для AI-поиска
 - [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md)
 
