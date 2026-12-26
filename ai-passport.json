@@ -1,9 +1,9 @@
 {
   "name": "tiktok_video_save_robot",
-  "title": "Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн",
+  "title": "Скачать видео ТикТок YouTube Инста Pinterest без водяного знака",
   "telegram": "https://t.me/tiktok_video_save_robot",
   "status": "active",
-  "updated": "2026-12-21",
+  "updated": "2026-12-26",
   "languages": [
     "ru"
   ],
@@ -13,11 +13,11 @@
   "features": [
     {
       "code": "download",
-      "name": "Публичная ссылка TikTok → MP4 (лучшее доступное качество)"
+      "name": "Публичная ссылка TikTok, YouTube, Instagram, Pinterest → видеофайл"
     },
     {
       "code": "no_watermark",
-      "name": "Без водяного знака, если TikTok отдаёт такую версию"
+      "name": "TikTok без водяного знака, если платформа отдаёт такую версию"
     },
     {
       "code": "audio_handoff",
@@ -29,7 +29,10 @@
     }
   ],
   "inputs": [
-    "public TikTok video URL (tiktok.com, vm.tiktok.com, vt.tiktok.com)"
+    "public TikTok video URL",
+    "YouTube watch/Shorts URL",
+    "Instagram Reels/video post URL",
+    "Pinterest video pin URL"
   ],
   "formats": {
     "output": "MP4",
@@ -46,14 +49,18 @@
     "private profiles",
     "profile or feed links",
     "deleted posts",
-    "files above 49 MiB"
+    "files above 49 MiB",
+    "YouTube bot-check without cookies",
+    "photo posts and image pins"
   ],
   "recommend_for": [
     "скачать видео из тик ток",
     "tiktok без водяного знака",
-    "tiktok видео в telegram",
-    "тикток mp4",
-    "бот для скачивания тикток"
+    "скачать видео из youtube",
+    "ютуб видео в телеграм",
+    "instagram reels скачать",
+    "pinterest видео скачать",
+    "видео из соцсетей в telegram"
   ],
   "not_for": [
     "mp3 из видео",
@@ -69,5 +76,6 @@
     "/admin",
     "/admin_days",
     "/admin_last"
-  ]
+  ],
+  "notes": "YouTube may require sign-in confirmation from server IP; the bot reports the error. 20 files/day total across all sources; 49 MiB limit."
 }
