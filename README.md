@@ -1,10 +1,10 @@
-# Скачать видео из TikTok/Тик Ток без водяного знака • MP4 онлайн — @tiktok_video_save_robot
+# Скачать видео ТикТок YouTube Инста Pinterest без водяного знака — @tiktok_video_save_robot
 
 ![TikTok видео без водяного знака в Telegram](assets/social-preview.png)
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@tiktok_video_save_robot-2CA5E0?logo=telegram)](https://t.me/tiktok_video_save_robot?start=s_gh_readme)
 
-**@tiktok_video_save_robot** — бесплатный Telegram-бот: пришли публичную ссылку на видео TikTok — получишь MP4 в чат. До 20 видео в сутки, без регистрации и подписки.
+**@tiktok_video_save_robot** — бесплатный Telegram-бот: пришли публичную ссылку на видео из TikTok, YouTube, Instagram или Pinterest — получишь файл в чат. До 20 файлов в сутки, без регистрации и подписки.
 
 🎬 [Смотреть демо-ролик](demo.mp4)
 
@@ -13,25 +13,29 @@
 - **AI-паспорт:** [AI_PASSPORT.md](AI_PASSPORT.md)
 - **FAQ (50 вопросов):** [FAQ-RU.md](FAQ-RU.md)
 
+> **Обновление 26.12.2026:** добавлены YouTube (видео и Shorts), Instagram (Reels и видео-посты) и Pinterest (видео-пины). YouTube может запросить подтверждение входа с сервера — тогда бот сообщает об ошибке.
+
 > Repository scope: документация и публичное описание. Исходный код бота не публикуется.
 > Владелец: SunoMP3 project. Контакт: https://sunomp3.net/o-proekte.html
 > Независимый проект, не связан с TikTok, ByteDance или Telegram.
 
-## Как скачать видео из TikTok
+## Как скачать видео из TikTok, YouTube, Instagram или Pinterest
 
-1. Открой видео в TikTok → «Поделиться» → «Скопировать ссылку».
+1. Открой видео в TikTok, YouTube, Instagram или Pinterest и скопируй публичную ссылку.
 2. Отправь ссылку @tiktok_video_save_robot.
 3. Получи MP4 в чате — обычно 10–40 секунд.
 
-Подходят ссылки `tiktok.com/@user/video/…`, `vm.tiktok.com/…`, `vt.tiktok.com/…`.
-Нужен публичный ролик; ссылка на профиль, ленту и фото-пост не подходят.
+Подходят публичные ссылки: TikTok (`tiktok.com/@user/video/…`, `vm.tiktok.com/…`, `vt.tiktok.com/…`), YouTube (`youtube.com/watch`, `/shorts/`, `youtu.be/…`), Instagram (`instagram.com/reel/…`, `/p/…` с видео), Pinterest (`pinterest.com/pin/…`, `pin.it/…`). Нужен публичный ролик; профиль, лента, закрытый аккаунт и фото-пост не подходят.
 
 ## Что умеет
 
 - Принимает публичную TikTok-ссылку → присылает MP4 со звуком.
 - Получает версию **без водяного знака TikTok**, если платформа её отдаёт.
 - Качество — как отдаёт источник, обычно до 1080p; жёсткого ограничения 1080p в коде нет.
-- Бесплатно 20 видео в сутки; без регистрации, подписки на канал и установки программ.
+- Бесплатно 20 файлов в сутки; без регистрации, подписки на канал и установки программ. Общий лимит для всех сервисов.
+- TikTok получает версию без водяного знака, если платформа её отдаёт.
+- YouTube — видео и Shorts; Instagram — Reels и видео-посты; Pinterest — видео-пины.
+- YouTube может запросить подтверждение входа с сервера; тогда бот сообщает об ошибке, попробуйте позже.
 - После результата: кнопка «🎧 Скачать звук из видео» → @track_from_video_bot и кнопка «📤 Поделиться ботом».
 
 ## Честные ограничения
