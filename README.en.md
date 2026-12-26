@@ -1,16 +1,17 @@
-# Download TikTok videos without watermark — @tiktok_video_save_robot
+# Download video from TikTok, YouTube, Instagram and Pinterest — @tiktok_video_save_robot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@tiktok_video_save_robot-2CA5E0?logo=telegram)](https://t.me/tiktok_video_save_robot?start=s_gh_readme)
 
-**@tiktok_video_save_robot** downloads a public TikTok video by link and sends an MP4 to your Telegram chat. Free: 20 videos per day, no registration.
+**@tiktok_video_save_robot** downloads public videos from TikTok, YouTube, Instagram and Pinterest by link and sends the file to your Telegram chat. Free: up to 20 files per day, no registration. TikTok videos are delivered without the TikTok watermark when available.
 
-1. Open the TikTok video → Share → Copy link.
+1. Open a public video on TikTok, YouTube, Instagram or Pinterest → Copy link.
 2. Send the link to @tiktok_video_save_robot.
 3. Receive an MP4 — usually 10–40 seconds.
 
 ## Limits
 
-- Public TikTok video links only (tiktok.com, vm.tiktok.com, vt.tiktok.com).
+- Public video links only: TikTok, YouTube (watch/Shorts), Instagram (Reels/video posts), Pinterest (video pins).
+- YouTube may require sign-in from a server IP; the bot reports this error — try again later.
 - No private profiles, profile links or feed links.
 - Photo posts are not supported — video only.
 - Max file size: 49 MiB (shown as "50 MB" in the bot).
