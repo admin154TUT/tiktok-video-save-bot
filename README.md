@@ -1,4 +1,6 @@
-# Скачать видео ТикТок YouTube Инста Pinterest без водяного знака — @tiktok_video_save_robot
+> **Обновление 27.12.2026:** бот теперь называется «Скачать видео из ВК» и принимает видео и клипы ВК: `vk.com/video…`, `vk.com/clip…`, `vkvideo.ru/…`. Прежние TikTok, YouTube, Instagram и Pinterest сохранены. Страница: https://sunomp3.net/skachat-video-iz-vk.html
+
+# Скачать видео из ВК, TikTok, YouTube, Instagram и Pinterest — @tiktok_video_save_robot
 
 ![TikTok видео без водяного знака в Telegram](assets/social-preview.png)
 
